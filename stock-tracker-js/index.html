@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stock Price Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Stock Price Tracker</h2>
+    <input type="text" id="symbol" placeholder="Enter stock symbol (e.g. AAPL)">
+    <button onclick="getStockData()">Track</button>
+    <p id="error"></p>
+    <canvas id="stockChart" width="600" height="400"></canvas>
+    <p id="change-info"></p>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
